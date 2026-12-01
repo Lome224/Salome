@@ -78,7 +78,7 @@
   }
   var VIEWS = {
     'art': { title: 'Art', html: function () { return rows(S.art); } },
-    'lab': { title: 'Lab', html: function () { return rows(S.research); } },
+    'lab': { title: 'Lab Project', html: function () { return rows(S.research); } },
     'scoring-post': { title: 'Scoring & Post', html: function () {
       return '<a class="lr-link" href="#listening-room">Listening Room →</a>' +
              '<div class="sub">Selected</div>' + rows(S.filmSelected) +
@@ -124,7 +124,7 @@
     return '<a class="lr-link" href="' + esc(x.href) + '"' + (x.here ? '' : ' target="_blank" rel="noopener"') +
            (x.download ? ' download' : '') + '>' + esc(x.label) + (x.here ? ' →' : ' ↗') + '</a>';
   }
-  var PARENT = { art: 'Art', lab: 'Lab', 'scoring-post': 'Scoring & Post' };
+  var PARENT = { art: 'Art', lab: 'Lab Project', 'scoring-post': 'Scoring & Post' };
   function docView(k) {
     var w = S.works && S.works[k], d = w && w.doc;
     if (!d) return null;
