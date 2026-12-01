@@ -22,7 +22,7 @@ window.SITE = {
   /* Desktop icons, top to bottom. kind: folder | file | mail | tide (opens the Tide window). */
   icons: [
     { label: 'Art', kind: 'folder', open: 'art' },
-    { label: 'Lab', kind: 'folder', open: 'lab' },
+    { label: 'Lab Project', kind: 'folder', open: 'lab' },
     { label: 'Scoring & Post', kind: 'folder', open: 'scoring-post' },
     { label: 'About', kind: 'file', open: 'about' },
     { label: 'Contact', kind: 'mail', open: 'contact' },
@@ -475,17 +475,17 @@ window.SITE = {
     "sub": "MIT collaboration · Spatial Audio Designer",
     "year": "2024",
     "role": "Spatial Audio Designer · Composer",
-    "note": "Unity · Wwise · Csound · VR accessibility",
+    "note": "Unity · Wwise · Max/MSP · VR accessibility",
     "desc": [
      "Spatial-audio designer and composer for a VR research collaboration supporting visually impaired children transitioning to sight.",
-     "Zhang designed and implemented a 3D spatial sound system in Unity and Wwise, developed generative audio prototypes in Csound, and worked with custom Foley recordings for virtual navigation.",
+     "Zhang designed and implemented a 3D spatial sound system in Unity and Wwise, developed generative audio prototypes in Max/MSP, and worked with custom Foley recordings for virtual navigation.",
      "The project demonstrates her technical practice in service of accessibility, perception, and embodied interaction rather than technology as an end in itself."
     ],
     "tags": [
      "MIT",
      "Unity",
      "Wwise",
-     "Csound",
+     "Max/MSP",
      "VR",
      "Accessibility"
     ],
