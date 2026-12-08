@@ -450,6 +450,10 @@ window.SITE = {
       "here": true
      },
      {
+      "label": "Open the EEG version by Pedro Sodre and Dr. Richard Boulanger",
+      "href": "https://tide-brain-wave.netlify.app/"
+     },
+     {
       "label": "Code on GitHub",
       "href": "https://github.com/Lome224/Tide"
      }
