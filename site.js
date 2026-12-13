@@ -103,10 +103,10 @@
         var inner = s.text ? s.text.map(function (t) { return '<p>' + t + '</p>'; }).join('') : s.rows.map(ent).join('');
         return '<div class="sec"><h3>' + esc(s.title) + '</h3>' + inner + '</div>';
       }).join('');
-      return '<div class="about"><div><img src="' + esc(S.media.photo) + '" alt="Salome Yichi Zhang" onerror="var a=this.closest(\'.about\');a.classList.add(\'nophoto\');this.parentNode.remove()"></div>' +
+      return '<div class="aboutpage"><div class="about"><div><img src="' + esc(S.media.photo) + '" alt="Salome Yichi Zhang" onerror="var a=this.closest(\'.about\');a.classList.add(\'nophoto\');this.parentNode.remove()"></div>' +
              '<div><h2>' + esc(S.name) + '</h2><p class="roles">' + esc(S.roles) + '</p>' +
              A.bio.map(function (t) { return '<p>' + t + '</p>'; }).join('') + '</div></div>' + secs +
-             '<a class="cvlink lr-link" href="' + esc(S.media.cv) + '" target="_blank" rel="noopener">View Full CV ↗</a>';
+             '<a class="cvlink lr-link" href="' + esc(S.media.cv) + '" target="_blank" rel="noopener">View Full CV ↗</a>' + '</div>';
     } },
     'contact': { title: 'Contact', html: function () {
       var C = S.contact;

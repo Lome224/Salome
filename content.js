@@ -1216,17 +1216,17 @@ window.SITE = {
 
   about: {
     bio: [
-      'Salome Yichi Zhang (b. 2002) is an award-winning Chinese-Canadian composer and sound artist working across sound art, film, and music technology. In New York City, her multichannel and multimedia works have been presented at THE BLANC, Flohaus Gallery, and NYU’s Audio Lab, including work produced by Michael Schumacher. While studying in Boston, her work was presented at Cyber Arts Gallery, Emerson Media Art Studio, and Fenway Art Studio.',
+      'Salome Yichi Zhang (b. 2002) is an award-winning Chinese-Canadian creative technologist, researcher, and composer working across sound art, film, and music technology. In New York City, her multichannel and multimedia works have been presented at THE BLANC, Flohaus Gallery, and NYU’s Audio Lab. While studying in Boston, her work was presented at Cyber Arts Gallery, Emerson Media Art Studio, and Fenway Art Studio.',
       'Zhang began her composition studies at the University of Toronto on a top-level scholarship before transferring to Berklee College of Music as a recipient of its World Tour Scholarship Award. She earned a B.M. in Electronic Production and Design and Film Scoring and was mentored by Neil Leonard at the Berklee Interdisciplinary Arts Institute. After graduation, she continued working with Leonard as a production assistant on <i>Midtown Sound: Listening Legacy</i>, his solo exhibition at THE BLANC.',
       'She has contributed music and sound to independent features, television productions, and more than 20 short films and animations. She was one of the sound designers on <i>Blue Planet Outside the Window</i>, the first live-action 8K documentary filmed entirely in space, and contributed to <i>Hope You Have a Good Trip</i>, the final feature by internationally acclaimed Tibetan filmmaker Pema Tseden, alongside projects with iQIYI and MIT’s Project Prakash. In 2025, her string quartet composition was featured on the Gaia Quartet’s Canadian tour and presented at the Canadian Music Centre in Toronto.'
     ],
     sections: [
       { title: 'Research', text: [
-        'Zhang studies how music carries meaning where words cannot, especially where it meets image and machines. Her research combines music perception with machine learning to understand how composers and listeners align sound with picture, down to where a film’s musical accents land. She also studies how an autonomous system can make music that still feels intentional. Her goal is to build tools that extend a composer’s intuition rather than replace it.'
+        'Zhang studies rest and listening: how silence and pauses shape what a listener hears, and how an autonomous system can phrase music that still feels intentional. Her kinetic sound sculpture <i>The Blue Left Spinning</i>, the subject of a paper in preparation for NIME 2027, tests how mechanical pauses shape musical phrasing. As a research assistant in Dr. Richard Boulanger’s Csound BrainLab, she designed <i>Tide</i>, a generative Csound instrument now integrated into the lab’s Muse EEG system, so that a listener’s brain state shapes the music in real time. A first listening study with the system is planned for ICMC 2027.'
       ] },
       { title: 'Education', rows: [
-        ['2023–2026', 'Berklee College of Music', 'Boston, USA', 'Bachelor of Music in Electronic Production and Design & Film Scoring | GPA 3.7', ['Minor in Creative Coding', 'Specialization in Sound Design for Video Games', 'Affiliation: Berklee Interdisciplinary Arts Institute', 'Berklee College of Music World Tour Scholarship']],
-        ['2020–2023', 'University of Toronto', 'Toronto, Canada', 'Bachelor of Music in Composition | GPA 3.8', ['Focused on orchestration, chamber writing, and interdisciplinary collaboration', 'University of Toronto Entrance Scholarship']]
+        ['2023–2026', 'Berklee College of Music', 'Boston, USA', 'Bachelor of Music in Electronic Production and Design & Film Scoring', ['Minor in Creative Coding', 'Specialization in Sound Design for Video Games', 'Affiliation: Berklee Interdisciplinary Arts Institute', 'Berklee College of Music World Tour Scholarship']],
+        ['2020–2023', 'University of Toronto', 'Toronto, Canada', 'Composition studies (transferred to Berklee)', ['Focused on orchestration, chamber writing, and interdisciplinary collaboration', 'University of Toronto Entrance Scholarship']]
       ] },
       { title: 'Professional Experience', rows: [
         ['2026', 'THE BLANC', 'New York, USA', 'Confluence: A Berklee Interdisciplinary Arts Institute Showcase', ['Production Assistant', 'Curated and artistically directed by Neil Leonard; the first collaboration between THE BLANC and BIAI.'], { href: 'https://www.theblanc.art/pap/confluence' }],
@@ -1236,33 +1236,26 @@ window.SITE = {
       { title: 'Awards, Competitions & Juried Selections', rows: [
         ['2026', 'SMTH International Contest, 5th Edition', 'Spain', 'Poetic Architecture', ['Winner, In-Between (Excerpt)', 'Displayed at 13 venues across Madrid, Alicante, Vitoria, Seville, Bilbao, Murcia, and Barcelona'], { href: 'https://www.smth-art.com/en/product-page/anna-ren', work: ['in-between', 'In-Between'] }],
         ['2026', 'Cannes Indie Shorts Award', 'Cannes, France', '', ['Semifinalist, In-Between'], { work: ['in-between', 'In-Between'], links: [['Poster with laurels', 'media/press/in-between-poster-laurels.jpg'], ['Anna Ren’s project page', 'https://www.annarenhe.com/project-15.html']] }],
-        ['2025', 'International Computer Music Conference', '', 'Berklee Call for Student Multichannel Work', ['Finalist']],
+        ['2025', 'Berklee Call for Student Multichannel Work, International Computer Music Conference', '', '', ['Finalist']],
         ['2025', 'Gaia Quartet', 'Toronto, Canada', 'Call for Works', ['Selected Composer, Dawn', 'Featured on the ensemble’s 2025 Canadian tour and presented at the Canadian Music Centre'], { href: 'https://cmccanada.org/event/gaia-quartet-cmc-artists-in-residence-in-time-album-launch-event/', work: ['dawn', 'Dawn'] }],
         ['2025', 'IMMERSED 2.0, Bedford Trio', 'Toronto, Canada', 'Call for Works', ['Selected Composer, Blue'], { href: 'https://www.bedfordtrio.com/immersed-biographies.html', work: ['blue', 'Blue'] }],
-        ['2024', 'Vivaldi International Music Competition', 'Season III', 'Cheat Code', ['Absolute First Prize, Film/Game Music', 'Absolute First Prize, Original Composition'], { href: 'https://vivaldicompetition.com', work: ['cheat-code', 'Cheat Code'], links: [['Winner announcement', 'media/press/vivaldi-2024-cheat-code.jpg']] }],
         ['2024', 'Denny Awards International Electronic Music Competition', '', '', ['Best Film Score, Cheat Code'], { work: ['cheat-code', 'Cheat Code'] }],
-        ['2023', 'LevelUp Showcase, presented by Ubisoft', 'Toronto, Canada', '', ['Honorable Mention, Best Game 2023, Red Herring'], { href: 'https://levelupshowcase.com/awards/', work: ['red-herring', 'Red Herring'] }],
-        ['2023', 'Berklee College of Music World Tour Scholarship', '', '', ['Recipient']],
-        ['2020', 'University of Toronto Entrance Scholarship', '', '', ['Recipient']]
+        ['2023', 'LevelUp Showcase, presented by Ubisoft', 'Toronto, Canada', '', ['Honorable Mention, Best Game 2023, Red Herring'], { href: 'https://levelupshowcase.com/awards/', work: ['red-herring', 'Red Herring'] }]
       ] },
       { title: 'Exhibitions & Screenings', rows: [
         ['2026', 'FLOHAUS Gallery', 'New York, USA', 'The Blue Left Spinning (solo exhibition)', ['Curated by Neil Leonard; guest multimedia visual artist Anna Ren'], { href: 'https://flohaus.nyc/exhibitions/salome-yichi-zhang-the-blue-left-spinning', work: ['the-blue-left-spinning', 'The Blue Left Spinning'], links: [['ArtRabbit', 'https://www.artrabbit.com/events/salome-yichi-zhang-the-blue-left-spinning'], ['Artsy', 'https://www.artsy.net/show/flohaus-gallery-salome-yichi-zhang-the-blue-left-spinning'], ['Artforum Artguide', 'https://artguide.artforum.com/artguide/flowing-space-24818/the-blue-left-spinning-269296']] }],
         ['2026', 'Digerati Experimental Media Festival', '', 'Replay', ['Official Selection, In-Between'], { work: ['in-between', 'In-Between'], links: [['Poster with laurels', 'media/press/in-between-poster-laurels.jpg']] }],
         ['2026', 'Cubicten', 'New York, USA', 'The Ultimate Prototype Digital Forest', ['Exhibitor, In-Between'], { work: ['in-between', 'In-Between'] }],
-        ['2026', 'AURORA Video Art Night (VAN 2026)', 'AT&T Discovery District, Dallas, USA', 'In-Between (Excerpt)', ['Exhibitor'], { href: 'https://dallasaurora.com/VIDEO-ART-NIGHT', work: ['in-between', 'In-Between'] }],
-        ['2025', 'Canadian Music Centre', 'Toronto, Canada', 'Gaia Quartet, CMC Artists in Residence: IN TIME Album Launch', ['Dawn'], { href: 'https://cmccanada.org/event/gaia-quartet-cmc-artists-in-residence-in-time-album-launch-event/', work: ['dawn', 'Dawn'] }]
+        ['2026', 'AURORA Video Art Night (VAN 2026)', 'AT&T Discovery District, Dallas, USA', 'In-Between (Excerpt)', ['Exhibitor'], { href: 'https://dallasaurora.com/VIDEO-ART-NIGHT', work: ['in-between', 'In-Between'] }]
       ] },
       { title: 'Press & Features', rows: [
         ['2026', 'Art Mag', '', '“Salome Yichi Zhang: Blue Left Spinning”', ['Feature on Zhang’s New York exhibition and interdisciplinary installation practice'], { href: 'https://artmag.org/salome-yichi-zhang-blue-left-spinning/', work: ['the-blue-left-spinning', 'The Blue Left Spinning'] }],
         ['2026', 'Monday Music', '', '“Documenting The Blue Left Spinning: A Kinetic Sound Sculpture by Salome Yichi Zhang”', ['Documentation'], { href: 'https://www.mondaymusic.net/post/documenting-the-blue-left-spinning-a-kinetic-sound-sculpture-by-salome-yichi-zhang/', work: ['the-blue-left-spinning', 'The Blue Left Spinning'] }],
-        ['2026', 'Berklee Electronic Production and Design Newsletter', '', '“EPD Graduate in the News”', ['Featured The Blue Left Spinning and the Art Mag article “When Broken Porcelain Speaks: Salome Yichi Zhang’s The Blue Left Spinning”'], { work: ['the-blue-left-spinning', 'The Blue Left Spinning'], links: [['Newsletter excerpt', 'media/press/epd-newsletter-2026.jpg'], ['Art Mag article', 'https://artmag.org/salome-yichi-zhang-blue-left-spinning/']] }],
-        ['2026', 'Berklee Electronic Production and Design Instagram', '', '“What Are You Making?”', ['Featured artist spotlight on The Blue Left Spinning'], { work: ['the-blue-left-spinning', 'The Blue Left Spinning'] }],
-        ['', 'Bedford Trio', '', 'IMMERSED 2.0 Composer Feature', ['Artist biography and project feature for Blue'], { href: 'https://www.bedfordtrio.com/immersed-biographies.html', work: ['blue', 'Blue'] }]
+        ['2026', 'Berklee Electronic Production and Design Newsletter', '', '“EPD Graduate in the News”', ['Featured The Blue Left Spinning and the Art Mag article “When Broken Porcelain Speaks: Salome Yichi Zhang’s The Blue Left Spinning”'], { work: ['the-blue-left-spinning', 'The Blue Left Spinning'], links: [['Newsletter excerpt', 'media/press/epd-newsletter-2026.jpg'], ['Art Mag article', 'https://artmag.org/salome-yichi-zhang-blue-left-spinning/']] }]
       ] },
       { title: 'Performance & Other Creative Experience', rows: [
         ['2026', 'WaterFire Arts Center', 'Providence, RI, USA', 'RIFT — Yuval Gar', ['Live Electronics & Keyboard Performer']],
-        ['2025', 'THE BLANC', 'New York, USA', 'Metamorphosis — Ophelia Ariadne', ['Pianist']],
-        ['2023–2024', 'El Mocambo / Queen Elizabeth Theatre / Victoria College', 'Toronto, Canada', 'Indie Rock Band Performances', ['Bass Guitarist']]
+        ['2025', 'THE BLANC', 'New York, USA', 'Metamorphosis — Ophelia Ariadne', ['Pianist']]
       ] }
     ]
   }
