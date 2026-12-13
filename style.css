@@ -225,6 +225,7 @@ section#controller{left:50%;top:50%;transform:translate(-50%,-50%);z-index:12;fl
   justify-content:center;gap:18px;letter-spacing:.08em;transition:opacity .7s}
 #enter.leaving{opacity:0;pointer-events:none}
 #enter[hidden]{display:none}
+#enter .logo{width:120px;height:120px;margin-bottom:6px}
 #enter .go{padding:10px 30px;font-size:13px;letter-spacing:.25em;cursor:pointer}
 #enter .sub{opacity:.6;letter-spacing:.04em;margin:0;font-weight:400}
 #enter .skip{background:none;border:0;opacity:.5;text-decoration:underline;cursor:pointer;font-size:12px}
