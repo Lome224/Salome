@@ -43,9 +43,8 @@ window.SITE = {
     ['Event Matcher', 'Research Project', '2026', 'Researcher'],
     ['Project Prakash', 'Interactive VR', '2024', 'Spatial Audio Designer · Composer'],
     ['CLOUD', 'Electronic Instrument', '2025', 'Developer'],
-    ['Csound Plugin 01', 'Audio Plugin', '2024', 'Developer'],
-    ['Csound Plugin 02', 'Audio Plugin', '2024', 'Developer'],
-    ['Machine Learning for Musicians', 'Machine Learning Study', '2025', 'Researcher · Developer']
+    ['Machine Learning for Musicians', 'Machine Learning Study', '2025', 'Researcher · Developer'],
+    ['Corpus Explorer', 'Max/MSP · FluCoMa', '2025', 'Developer']
   ],
 
   filmSelected: [
@@ -542,80 +541,19 @@ window.SITE = {
     ],
     "links": []
    },
-   "csound-plugin-01": {
-    "title": "Csound Plugin 01",
-    "parent": "lab",
-    "sub": "Audio Plugin · 2024",
-    "year": "2024",
-    "role": "Developer",
-    "desc": [
-     "A sampler prototype developed in Csound and Cabbage, bringing sample playback, envelope control and delay processing into a single interface. The project connects code with listening through adjustable sound parameters and documents Zhang’s exploration of sample processing and custom audio tools."
-    ],
-    "tags": [],
-    "image": {
-     "src": "media/works/L03_csound-plugin-01__csound-sampler-interface.png",
-     "alt": "Original sampler interface"
-    },
-    "audio": [
-     {
-      "title": "Reconstructed playback-core demonstration; not an archival plugin recording",
-      "src": "media/works/L03_csound-plugin-01__RECONSTRUCTED-sampler-demo.mp3",
-      "dur": 12
-     }
-    ],
-    "docs": [
-     {
-      "label": "Sampler · interface, playback & Csound code",
-      "href": "media/works/L03_csound-plugin-01__csound-sampler.csd",
-      "download": true
-     }
-    ],
-    "links": []
-   },
-   "csound-plugin-02": {
-    "title": "Csound Plugin 02",
-    "parent": "lab",
-    "sub": "Audio Plugin · 2024",
-    "year": "2024",
-    "role": "Developer",
-    "desc": [
-     "An FM synthesis instrument developed in Csound and Cabbage, with independent carrier and modulation envelopes, presets and output metering. The project translates synthesis logic into a playable interface, exploring electronic timbre through modulation and envelope shaping. Its documentation includes the original audio demonstration, interface and complete source code."
-    ],
-    "tags": [],
-    "image": {
-     "src": "media/works/L04_csound-plugin-02__csound-fm.png",
-     "alt": "FM Synthesis · original interface"
-    },
-    "audio": [
-     {
-      "title": "FM Synthesis · original demo",
-      "src": "media/works/L04_csound-plugin-02__csound-fm-demo.mp3",
-      "dur": 21
-     }
-    ],
-    "docs": [
-     {
-      "label": "Download complete FM instrument source",
-      "href": "media/works/L04_csound-plugin-02__csound-fm.csd",
-      "download": true
-     }
-    ],
-    "links": []
-   },
    "machine-learning-for-musicians": {
     "title": "Machine Learning for Musicians",
     "parent": "lab",
-    "sub": "Machine Learning Study · 2025 · Corpus Explorer and genre classifier",
+    "sub": "Machine Learning Study · 2025",
     "year": "2025",
     "role": "Researcher · Developer",
     "desc": [
-     "Two projects from a course in machine learning for musicians: Corpus Explorer, the final project, and a genre classifier, the midterm."
+     "A midterm experiment in machine learning for musicians, using a convolutional neural network to classify ten music genres. Audio is converted into mel-spectrograms, with separate notebooks covering preprocessing, training and prediction. Example predictions and a confusion matrix help examine the patterns learned by the model and the genres it still confuses."
     ],
     "tags": [],
     "image": {
-     "src": "media/works/L07_machine-learning-for-musicians__corpus-explorer-patch.png",
-     "alt": "Corpus Explorer, the full Max/MSP patch",
-     "full": "media/works/L07_machine-learning-for-musicians__corpus-explorer-patch.png"
+     "src": "media/works/L07_machine-learning-for-musicians__ml-musicians-classification.png",
+     "alt": "Music genre classifier · original midterm prediction example"
     },
     "image2": {
      "src": "media/works/L07_machine-learning-for-musicians__ml-musicians-confusion.png",
@@ -624,12 +562,7 @@ window.SITE = {
     "audio": [],
     "docs": [
      {
-      "label": "Download Corpus Explorer: Max patch, proposal, status report and documentation",
-      "href": "media/works/L07_machine-learning-for-musicians__corpus-explorer-source.zip",
-      "download": true
-     },
-     {
-      "label": "Genre classifier: explore the results",
+      "label": "Explore the classifier and results",
       "href": "media/works/L07_machine-learning-for-musicians__ml-musicians-notes.html"
      },
      {
@@ -638,27 +571,43 @@ window.SITE = {
       "download": true
      }
     ],
-    "links": [],
+    "links": []
+   },
+   "corpus-explorer": {
+    "title": "Corpus Explorer",
+    "parent": "lab",
+    "sub": "Max/MSP · FluCoMa · Machine Learning · 2025",
+    "year": "2025",
+    "role": "Developer",
+    "desc": [
+     "Corpus Explorer, the final project for a course in machine learning for musicians, is a Max/MSP and FluCoMa patch that slices a sound corpus at onsets, describes each slice with MFCC statistics, maps the slices in 2D with UMAP, and plays the slice nearest the cursor. Zhang extended it with an event log of the listener’s path through the map and began a first-order Markov chain that learns the listener’s moves from slice to slice.",
+     "The analysis, the map, playback and the event log work. The Markov learning is still unfinished: transitions are not yet recorded reliably, so the system does not generate sequences of its own."
+    ],
+    "tags": [],
+    "image": {
+     "src": "media/works/L08_corpus-explorer__corpus-explorer-patch.png",
+     "alt": "Corpus Explorer, the full Max/MSP patch",
+     "full": "media/works/L08_corpus-explorer__corpus-explorer-patch.png"
+    },
     "sections": [
      {
-      "title": "Final project: Corpus Explorer",
-      "divider": true,
-      "html": "<p>Corpus Explorer is a Max/MSP and FluCoMa patch that slices a sound corpus at onsets, describes each slice with MFCC statistics, maps the slices in 2D with UMAP, and plays the slice nearest the cursor. Zhang extended it with an event log of the listener’s path through the map and began a first-order Markov chain that learns the listener’s moves from slice to slice.</p><p>The analysis, the map, playback and the event log work. The Markov learning is still unfinished: transitions are not yet recorded reliably, so the system does not generate sequences of its own.</p>"
-     },
-     {
       "title": "From sound to map",
-      "html": "<p>The folder of recordings is joined into one buffer and cut at each onset. Every slice is described by 13 MFCCs summarised by 7 statistics, 91 values in all. UMAP reduces those to two dimensions, and a k-d tree finds the slice closest to any point clicked on the map.</p><figure><img src=\"media/works/L07_machine-learning-for-musicians__corpus-explorer-analysis.png\" style=\"max-width:380px\" alt=\"The normalised 2D map of a 23-slice piano corpus, printed in the Max console\" loading=\"lazy\"><figcaption>The normalised 2D map of a 23-slice piano corpus, printed in the Max console</figcaption></figure>"
+      "html": "<p>The folder of recordings is joined into one buffer and cut at each onset. Every slice is described by 13 MFCCs summarised by 7 statistics, 91 values in all. UMAP reduces those to two dimensions, and a k-d tree finds the slice closest to any point clicked on the map.</p><figure><img src=\"media/works/L08_corpus-explorer__corpus-explorer-analysis.png\" style=\"max-width:380px\" alt=\"The normalised 2D map of a 23-slice piano corpus, printed in the Max console\" loading=\"lazy\"><figcaption>The normalised 2D map of a 23-slice piano corpus, printed in the Max console</figcaption></figure>"
      },
      {
       "title": "The event log",
-      "html": "<p>Each move through the map is sent as an event, shown as it happens and saved to a text file, so a listening session can be studied afterwards.</p><figure><img src=\"media/works/L07_machine-learning-for-musicians__corpus-explorer-log.png\" style=\"max-width:560px\" alt=\"The logging subpatch: events are displayed live and written to max_log.txt\" loading=\"lazy\"><figcaption>The logging subpatch: events are displayed live and written to max_log.txt</figcaption></figure>"
-     },
-     {
-      "title": "Midterm: music genre classifier",
-      "divider": true,
-      "html": "<p>A midterm experiment in machine learning for musicians, using a convolutional neural network to classify ten music genres. Audio is converted into mel-spectrograms, with separate notebooks covering preprocessing, training and prediction. Example predictions and a confusion matrix help examine the patterns learned by the model and the genres it still confuses.</p><figure><img src=\"media/works/L07_machine-learning-for-musicians__ml-musicians-classification.png\" alt=\"Music genre classifier · original midterm prediction example\" loading=\"lazy\"><figcaption>Music genre classifier · original midterm prediction example</figcaption></figure>"
+      "html": "<p>Each move through the map is sent as an event, shown as it happens and saved to a text file, so a listening session can be studied afterwards.</p><figure><img src=\"media/works/L08_corpus-explorer__corpus-explorer-log.png\" style=\"max-width:560px\" alt=\"The logging subpatch: events are displayed live and written to max_log.txt\" loading=\"lazy\"><figcaption>The logging subpatch: events are displayed live and written to max_log.txt</figcaption></figure>"
      }
-    ]
+    ],
+    "audio": [],
+    "docs": [
+     {
+      "label": "Download Corpus Explorer: Max patch, proposal, status report and documentation",
+      "href": "media/works/L08_corpus-explorer__corpus-explorer-source.zip",
+      "download": true
+     }
+    ],
+    "links": []
    },
    "once-upon-a-time-in-boston": {
     "title": "Once Upon a Time in Boston",
