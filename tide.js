@@ -75,7 +75,10 @@
     tideReady.then(function () { return window.Tide.start(); }).then(finish, finish);
     setTimeout(finish, 8000);                                        /* never keep a visitor waiting here; the sound follows */
   }
-  if (cameBack()) { enter.hidden = true; window.dispatchEvent(new Event('site-entered')); $('status').textContent = 'Paused. PLAY starts the sound.'; }
+  /* a link straight to a work (#w/…) or the Listening Room skips this screen, with Tide paused,
+     so someone sent to one piece sees it at once */
+  function deepLinked() { return /^#(w\/|listening-room)/.test(location.hash); }
+  if (cameBack() || deepLinked()) { enter.hidden = true; window.dispatchEvent(new Event('site-entered')); $('status').textContent = 'Paused. PLAY starts the sound.'; }
   $('go').addEventListener('click', enterWithSound);
   $('skip').addEventListener('click', leaveEnter);
   document.addEventListener('keydown', function (e) {

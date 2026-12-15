@@ -253,3 +253,5 @@ section#controller{left:50%;top:50%;transform:translate(-50%,-50%);z-index:12;fl
   .controls{position:fixed}
 }
 @media (prefers-reduced-motion:reduce){.banner .track{animation:none}}
+
+.work p.mine{margin:2px 0 14px;font-size:12.5px;line-height:1.6}

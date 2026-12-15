@@ -153,7 +153,7 @@
     if (!w) return null;
     return { title: w.title, wide: true, quiet: !!(w.vimeo || w.video || (w.audio && w.audio.length)), html: function () {
       var h = '<a class="lr-link" href="#' + w.parent + '">← ' + esc(PARENT[w.parent] || 'Back') + '</a><div class="work">';
-      h += '<h2>' + esc(w.title) + '</h2>' + (w.sub ? '<p class="meta">' + esc(w.sub) + '</p>' : '');
+      h += '<h2>' + esc(w.title) + '</h2>' + (w.sub ? '<p class="meta">' + esc(w.sub) + '</p>' : '') + (w.mine ? '<p class="mine"><b>My role:</b> ' + esc(w.mine) + '</p>' : '');
       if (w.vimeo) {
         h += '<div class="vid"><iframe src="https://player.vimeo.com/video/' + esc(w.vimeo) +
              '?dnt=1&title=0&byline=0&portrait=0&color=ffd27a" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="' + esc(w.title) + '"></iframe></div>';
