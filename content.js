@@ -602,7 +602,7 @@ window.SITE = {
     "audio": [],
     "docs": [
      {
-      "label": "Download Corpus Explorer: Max patch, proposal, status report and documentation",
+      "label": "Download Corpus Explorer: final Max patch and README",
       "href": "media/works/L08_corpus-explorer__corpus-explorer-source.zip",
       "download": true
      }
