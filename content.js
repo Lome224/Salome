@@ -605,16 +605,17 @@ window.SITE = {
    "machine-learning-for-musicians": {
     "title": "Machine Learning for Musicians",
     "parent": "lab",
-    "sub": "Machine Learning Study · 2025",
+    "sub": "Machine Learning Study · 2025 · Corpus Explorer and genre classifier",
     "year": "2025",
     "role": "Researcher · Developer",
     "desc": [
-     "A midterm experiment in machine learning for musicians, using a convolutional neural network to classify ten music genres. Audio is converted into mel-spectrograms, with separate notebooks covering preprocessing, training and prediction. Example predictions and a confusion matrix help examine the patterns learned by the model and the genres it still confuses."
+     "Two projects from a course in machine learning for musicians: Corpus Explorer, the final project, and a genre classifier, the midterm."
     ],
     "tags": [],
     "image": {
-     "src": "media/works/L07_machine-learning-for-musicians__ml-musicians-classification.png",
-     "alt": "Music genre classifier · original midterm prediction example"
+     "src": "media/works/L07_machine-learning-for-musicians__corpus-explorer-patch.png",
+     "alt": "Corpus Explorer, the full Max/MSP patch",
+     "full": "media/works/L07_machine-learning-for-musicians__corpus-explorer-patch.png"
     },
     "image2": {
      "src": "media/works/L07_machine-learning-for-musicians__ml-musicians-confusion.png",
@@ -623,7 +624,12 @@ window.SITE = {
     "audio": [],
     "docs": [
      {
-      "label": "Explore the classifier and results",
+      "label": "Download Corpus Explorer: Max patch, proposal, status report and documentation",
+      "href": "media/works/L07_machine-learning-for-musicians__corpus-explorer-source.zip",
+      "download": true
+     },
+     {
+      "label": "Genre classifier: explore the results",
       "href": "media/works/L07_machine-learning-for-musicians__ml-musicians-notes.html"
      },
      {
@@ -632,7 +638,27 @@ window.SITE = {
       "download": true
      }
     ],
-    "links": []
+    "links": [],
+    "sections": [
+     {
+      "title": "Final project: Corpus Explorer",
+      "divider": true,
+      "html": "<p>Corpus Explorer is a Max/MSP and FluCoMa patch that slices a sound corpus at onsets, describes each slice with MFCC statistics, maps the slices in 2D with UMAP, and plays the slice nearest the cursor. Zhang extended it with an event log of the listener’s path through the map and began a first-order Markov chain that learns the listener’s moves from slice to slice.</p><p>The analysis, the map, playback and the event log work. The Markov learning is still unfinished: transitions are not yet recorded reliably, so the system does not generate sequences of its own.</p>"
+     },
+     {
+      "title": "From sound to map",
+      "html": "<p>The folder of recordings is joined into one buffer and cut at each onset. Every slice is described by 13 MFCCs summarised by 7 statistics, 91 values in all. UMAP reduces those to two dimensions, and a k-d tree finds the slice closest to any point clicked on the map.</p><figure><img src=\"media/works/L07_machine-learning-for-musicians__corpus-explorer-analysis.png\" style=\"max-width:380px\" alt=\"The normalised 2D map of a 23-slice piano corpus, printed in the Max console\" loading=\"lazy\"><figcaption>The normalised 2D map of a 23-slice piano corpus, printed in the Max console</figcaption></figure>"
+     },
+     {
+      "title": "The event log",
+      "html": "<p>Each move through the map is sent as an event, shown as it happens and saved to a text file, so a listening session can be studied afterwards.</p><figure><img src=\"media/works/L07_machine-learning-for-musicians__corpus-explorer-log.png\" style=\"max-width:560px\" alt=\"The logging subpatch: events are displayed live and written to max_log.txt\" loading=\"lazy\"><figcaption>The logging subpatch: events are displayed live and written to max_log.txt</figcaption></figure>"
+     },
+     {
+      "title": "Midterm: music genre classifier",
+      "divider": true,
+      "html": "<p>A midterm experiment in machine learning for musicians, using a convolutional neural network to classify ten music genres. Audio is converted into mel-spectrograms, with separate notebooks covering preprocessing, training and prediction. Example predictions and a confusion matrix help examine the patterns learned by the model and the genres it still confuses.</p><figure><img src=\"media/works/L07_machine-learning-for-musicians__ml-musicians-classification.png\" alt=\"Music genre classifier · original midterm prediction example\" loading=\"lazy\"><figcaption>Music genre classifier · original midterm prediction example</figcaption></figure>"
+     }
+    ]
    },
    "once-upon-a-time-in-boston": {
     "title": "Once Upon a Time in Boston",
