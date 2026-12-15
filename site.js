@@ -151,7 +151,7 @@
     if (dm) return docView(dm[1]);
     var w = S.works && S.works[k];
     if (!w) return null;
-    return { title: w.title, wide: true, quiet: !!(w.vimeo || w.video || (w.audio && w.audio.length)), html: function () {
+    return { title: w.title, wide: true, quiet: !!(w.vimeo || w.video || (w.videos && w.videos.length) || (w.audio && w.audio.length)), html: function () {
       var h = '<a class="lr-link" href="#' + w.parent + '">← ' + esc(PARENT[w.parent] || 'Back') + '</a><div class="work">';
       h += '<h2>' + esc(w.title) + '</h2>' + (w.sub ? '<p class="meta">' + esc(w.sub) + '</p>' : '') + (w.mine ? '<p class="mine"><b>My role:</b> ' + esc(w.mine) + '</p>' : '');
       if (w.vimeo) {
@@ -168,7 +168,12 @@
         return '<figure' + (cls ? ' class="' + cls + '"' : '') + '>' + img +
                (im.alt ? '<figcaption>' + esc(im.alt) + '</figcaption>' : '') + '</figure>';
       }
-      var hasVid = !!(w.vimeo || w.video);
+      (w.videos || []).forEach(function (v) {
+        h += '<figure class="vfig"><div class="vid"><iframe src="https://player.vimeo.com/video/' + esc(v.vimeo) +
+             '?dnt=1&title=0&byline=0&portrait=0&color=ffd27a" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen loading="lazy" title="' + esc(v.caption || w.title) + '"></iframe></div>' +
+             (v.caption ? '<figcaption>' + esc(v.caption) + '</figcaption>' : '') + '</figure>';
+      });
+      var hasVid = !!(w.vimeo || w.video || (w.videos && w.videos.length));
       if (w.image && !hasVid) h += fig(w.image);
       (w.desc || []).forEach(function (p) { h += '<p>' + esc(p) + '</p>'; });
       /* works with a documentation page (fourth layer) keep this page to the video and description */

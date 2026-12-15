@@ -108,7 +108,7 @@ window.SITE = {
      "Porcelain",
      "Projection"
     ],
-    "vimeo": "1246055721",
+    "vimeo": "1255349986",
     "image": {
      "src": "media/works/P01_the-blue-left-spinning__spinning-poster.jpg",
      "alt": "The Blue Left Spinning · Flohaus Gallery exhibition poster"
@@ -441,6 +441,7 @@ window.SITE = {
     "title": "Tide",
     "parent": "lab",
     "sub": "Generative Music System · 2026–present · work in progress",
+    "videos": [{"vimeo": "1255366393", "caption": "Tide with EEG: the music driven by brainwaves through the Muse headband"}, {"vimeo": "1255366511", "caption": "Tide, synthesizer version"}],
     "year": "2026–present",
     "role": "Composer · Developer",
     "desc": [

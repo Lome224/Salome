@@ -255,3 +255,4 @@ section#controller{left:50%;top:50%;transform:translate(-50%,-50%);z-index:12;fl
 @media (prefers-reduced-motion:reduce){.banner .track{animation:none}}
 
 .work p.mine{margin:2px 0 14px;font-size:12.5px;line-height:1.6}
+.work figure.vfig{margin:0 0 18px}.work figure.vfig .vid{margin-bottom:6px}
