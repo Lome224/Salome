@@ -60,7 +60,14 @@
      goes straight to the desktop, with Tide paused; PLAY starts it. */
   var enter = $('enter');
   function cameBack() { var nav = performance.getEntriesByType('navigation')[0]; return !!nav && nav.type === 'back_forward'; }
+  /* remember the visit, so a return within a few hours skips this screen */
+  var SEEN_KEY = 'tide-entered-at', SEEN_FOR = 4 * 60 * 60 * 1000;     /* 4 hours */
+  function markSeen() { try { localStorage.setItem(SEEN_KEY, String(Date.now())); } catch (e) {} }
+  function seenRecently() {
+    try { var t = +localStorage.getItem(SEEN_KEY); return t > 0 && Date.now() - t < SEEN_FOR; } catch (e) { return false; }
+  }
   function leaveEnter() {
+    markSeen();
     window.dispatchEvent(new Event('site-entered'));                 /* site.js starts the video, if it has not */
     enter.classList.add('leaving');                                  /* fades out (style.css) */
     setTimeout(function () { enter.hidden = true; }, 750);
@@ -75,10 +82,11 @@
     tideReady.then(function () { return window.Tide.start(); }).then(finish, finish);
     setTimeout(finish, 8000);                                        /* never keep a visitor waiting here; the sound follows */
   }
-  /* a link straight to a work (#w/…) or the Listening Room skips this screen, with Tide paused,
-     so someone sent to one piece sees it at once */
-  function deepLinked() { return /^#(w\/|listening-room)/.test(location.hash); }
-  if (cameBack() || deepLinked()) { enter.hidden = true; window.dispatchEvent(new Event('site-entered')); $('status').textContent = 'Paused. PLAY starts the sound.'; }
+  /* the entry screen shows only on the homepage, and only if this browser has not entered in the
+     last few hours. A link to any window (#about, #lab, #w/…) skips it, with Tide paused, so someone
+     sent to one piece sees it at once; PLAY at the bottom left starts the sound. */
+  function deepLinked() { return location.hash.length > 1; }
+  if (cameBack() || deepLinked() || seenRecently()) { enter.hidden = true; window.dispatchEvent(new Event('site-entered')); $('status').textContent = 'Paused. PLAY starts the sound.'; }
   $('go').addEventListener('click', enterWithSound);
   $('skip').addEventListener('click', leaveEnter);
   document.addEventListener('keydown', function (e) {
