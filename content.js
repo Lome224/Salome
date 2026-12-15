@@ -40,11 +40,10 @@ window.SITE = {
 
   research: [
     ['Tide', 'Generative Music System', '2026–present', 'Composer · Developer'],
-    ['Event Matcher', 'Research Project', '2026', 'Researcher'],
     ['Project Prakash', 'Interactive VR', '2024', 'Spatial Audio Designer · Composer'],
     ['CLOUD', 'Electronic Instrument', '2025', 'Developer'],
-    ['Machine Learning for Musicians', 'Machine Learning Study', '2025', 'Researcher · Developer'],
-    ['Corpus Explorer', 'Max/MSP · FluCoMa', '2025', 'Developer']
+    ['Corpus Explorer', 'Max/MSP · FluCoMa', '2025', 'Developer'],
+    ['Genre Classifier', 'Machine Learning Study', '2025', 'Researcher · Developer']
   ],
 
   filmSelected: [
@@ -468,20 +467,6 @@ window.SITE = {
      }
     ]
    },
-   "event-matcher": {
-    "title": "Event Matcher",
-    "parent": "lab",
-    "sub": "Research Project · 2026",
-    "year": "2026",
-    "role": "Researcher",
-    "desc": [
-     "An early-stage research proposal on how directors and musicians communicate musical intent through emotional, contextual and metaphorical language, and how those descriptions might relate to interpretable changes in music. The proposal grows out of Zhang’s film-scoring collaborations and her interest in the relationship between music cognition, emotion and creative decision-making. It is presented as a research concept."
-    ],
-    "tags": [],
-    "audio": [],
-    "docs": [],
-    "links": []
-   },
    "project-prakash": {
     "title": "Project Prakash",
     "parent": "lab",
@@ -541,8 +526,8 @@ window.SITE = {
     ],
     "links": []
    },
-   "machine-learning-for-musicians": {
-    "title": "Machine Learning for Musicians",
+   "genre-classifier": {
+    "title": "Genre Classifier",
     "parent": "lab",
     "sub": "Machine Learning Study · 2025",
     "year": "2025",
