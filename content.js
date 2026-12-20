@@ -927,9 +927,9 @@ window.SITE = {
     "sub": "Television Series · 2025",
     "year": "2025",
     "role": "Additional Music · Synth Design",
-    "note": "Television series · CCTV and Netflix Asia",
+    "note": "Television series · CCTV and Netflix",
     "desc": [
-     "Television scoring that combines original composition with electronic sound creation. Zhang contributed additional music and synthesizer sound design to The Depth of Wumeng, working on both musical material and the creation of electronic timbres. The series aired on CCTV and is streaming on Netflix in Asia."
+     "Television scoring that combines original composition with electronic sound creation. Zhang contributed additional music and synthesizer sound design to The Depth of Wumeng, working on both musical material and the creation of electronic timbres. The series aired on CCTV and is streaming on Netflix."
     ],
     "tags": [],
     "image": {
