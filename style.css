@@ -254,7 +254,15 @@ section#controller{left:50%;top:50%;transform:translate(-50%,-50%);z-index:12;fl
 }
 /* phones: PLAY, VOLUME and BINAURAL stay on one row, smaller */
 @media (max-width:600px){
-  #tide{left:10px;right:10px;bottom:12px}
+  /* more breathing room: smaller readme text, airier icon grid, and space so nothing sits under the controls */
+  body{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  #readme{margin:16px 14px}
+  #readme .body{font-size:12px;line-height:1.65;padding:12px 14px}
+  .icons{padding:22px 14px 10px;row-gap:22px;column-gap:14px}
+  .icon .label{font-size:12px}
+  .tide-now{font-size:10px}
+  .tide-bar output{font-size:9.5px;min-width:2.2em}
+  #tide{left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom))}
   .tide-bar{flex-wrap:nowrap;gap:6px;width:100%}
   .tide-bar button,.tide-bar label{padding:5px 7px;font-size:9.5px;letter-spacing:.06em}
   .tide-bar #play,.tide-bar #bin{width:auto;flex:0 0 auto}
