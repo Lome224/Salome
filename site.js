@@ -81,6 +81,7 @@
     'lab': { title: 'Lab Project', html: function () { return rows(S.research); } },
     'scoring-post': { title: 'Scoring & Post', html: function () {
       return '<a class="lr-link" href="#listening-room">Listening Room →</a>' +
+             '<a class="lr-link" style="margin-left:12px" href="https://www.imdb.com/name/nm16722679/" target="_blank" rel="noopener">IMDb ↗</a>' +
              '<div class="sub">Official Festival Selections</div>' +
              '<p>Films featuring Zhang’s music or sound work have been selected by the following festivals.</p>' +
              '<ul style="line-height:1.6">' + S.filmFestivals.map(function (name) { return '<li>' + esc(name) + '</li>'; }).join('') + '</ul>' +
