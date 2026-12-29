@@ -73,8 +73,8 @@ a{color:inherit}
 /* Center without a transform: transformed, scrolling ancestors can leave embedded
    players with stale hit-test regions in Chrome, stealing hover from nearby links. */
 #panel{inset:0;margin:auto;height:fit-content;opacity:0;pointer-events:none;
-  width:min(600px, 92vw);max-height:80vh;display:flex;flex-direction:column;transition:opacity .2s}
-#panel.wide{width:min(860px, 94vw)}
+  width:min(760px, 92vw);max-height:86vh;display:flex;flex-direction:column;transition:opacity .2s}
+#panel.wide{width:min(980px, 94vw)}
 #panel.show{opacity:1;pointer-events:auto}
 #panel > .bar{flex-shrink:0}
 #panel .body{min-height:0;font-size:12px;line-height:1.45}
