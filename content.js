@@ -9,8 +9,10 @@ window.SITE = {
   roles: 'Creative Technologist · Researcher · Composer',
 
   statement:
-    '<p>Hi! I build systems that make music, asking one question: how does sound carry meaning and nuance where words cannot?</p>' +
-    '<p>I pursue it both as an artist and as a researcher, studying how listeners connect sound to image and feeling. In <i>The Blue Left Spinning</i>, porcelain fragments from my family’s kilns become a self-playing composition, where the machine’s pauses are as composed as its sounds. I work by suggestion rather than statement, letting listeners feel what is not said.</p>',
+    '<p>I am drawn to what remains unspoken. Through music and objects, I give form to experiences that resist articulation, such as an inherited memory or a feeling that pulls in two directions at once.</p>' +
+    '<p>A machine that slows can seem to hesitate, just as a fragment of porcelain can carry generations of memory. And a pause can hold something that a musical phrase cannot.</p>' +
+    '<p>As a composer and creative technologist, I write for film and build my own instruments, looking for the point at which a mechanical gesture begins to feel human.</p>' +
+    '<p>As a researcher, I study how we listen, why the same silence is heard by one person as a breath and by another as a rupture, and how technology can expand our capacity to empathize with experiences beyond our own.</p>',
 
   /* Files the site loads. Put them in the media/ folder with these names. */
   media: {
