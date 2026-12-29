@@ -16,7 +16,8 @@ window.SITE = {
   media: {
     video: 'media/backdrop.mp4',
     photo: 'media/salome.jpg',
-    cv: 'media/CV_Salome_Zhang.pdf'
+    cv: 'media/Zhang_Salome_Artist_CV.pdf',
+    cvAcademic: 'media/Zhang_Salome_Academic_CV.pdf'
   },
 
   /* Desktop icons, top to bottom. kind: folder | file | mail | tide (opens the Tide window). */
@@ -65,7 +66,7 @@ window.SITE = {
     ['Cheat Code', 'Short Film', '2024', 'Composer · Sound Designer'],
     ['Red Herring', 'Game', '2023', 'Composer · Lead Sound Designer'],
     ['Enjoy Your Journey', 'Feature Film', '2025', 'Additional Music'],
-    ['The Depth of Wumeng', 'Television Series', '2025', 'Additional Music · Synth Design'],
+    ['The Depths of Wumeng', 'Television Series', '2025', 'Additional Music · Synth Design'],
     ['Sleep All Day', 'Short Film', '2025', 'Composer'],
     ['Love Tears and Choice', 'Short Film', '2026', 'Composer'],
     ['Ochiho’s Theme', 'Short Film', '2023', 'Composer'],
@@ -923,15 +924,15 @@ window.SITE = {
     ],
     "imageWithVideo": true
    },
-   "the-depth-of-wumeng": {
-    "title": "The Depth of Wumeng",
+   "the-depths-of-wumeng": {
+    "title": "The Depths of Wumeng",
     "parent": "scoring-post",
     "sub": "Television Series · 2025",
     "year": "2025",
     "role": "Additional Music · Synth Design",
-    "note": "Television series · CCTV and Netflix",
+    "note": "Television series · iQIYI and Netflix",
     "desc": [
-     "Television scoring that combines original composition with electronic sound creation. Zhang contributed additional music and synthesizer sound design to The Depth of Wumeng, working on both musical material and the creation of electronic timbres. The series aired on CCTV and is streaming on Netflix."
+     "Television scoring that combines original composition with electronic sound creation. Zhang contributed additional music and synthesizer sound design to The Depths of Wumeng, working on both musical material and the creation of electronic timbres. The series is streaming on iQIYI and Netflix."
     ],
     "tags": [],
     "image": {

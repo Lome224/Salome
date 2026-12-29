@@ -81,10 +81,10 @@
     'lab': { title: 'Lab Project', html: function () { return rows(S.research); } },
     'scoring-post': { title: 'Scoring & Post', html: function () {
       return '<a class="lr-link" href="#listening-room">Listening Room →</a>' +
-             '<div class="sub">Selected</div>' + rows(S.filmSelected) + 
              '<div class="sub">Official Festival Selections</div>' +
              '<p>Films featuring Zhang’s music or sound work have been selected by the following festivals.</p>' +
              '<ul style="line-height:1.6">' + S.filmFestivals.map(function (name) { return '<li>' + esc(name) + '</li>'; }).join('') + '</ul>' +
+             '<div class="sub">Selected</div>' + rows(S.filmSelected) +
              '<div class="sub">All Film</div>' + rows(S.filmAll) +
              '<div class="sub">Rescore</div>' + rows(S.filmRescore) +
              '<div class="sub">Sound Design & Post</div>' + rows(S.filmPost);
@@ -101,15 +101,16 @@
         }).join('');
     } },
     'about': { title: S.name, wide: true, html: function () {
+      /* bio, artist statement, and the two CVs; the full record lives in the CVs */
       var A = S.about;
-      var secs = A.sections.map(function (s) {
-        var inner = s.text ? s.text.map(function (t) { return '<p>' + t + '</p>'; }).join('') : s.rows.map(ent).join('');
-        return '<div class="sec"><h3>' + esc(s.title) + '</h3>' + inner + '</div>';
-      }).join('');
       return '<div class="aboutpage"><div class="about"><div><img src="' + esc(S.media.photo) + '" alt="Salome Yichi Zhang" onerror="var a=this.closest(\'.about\');a.classList.add(\'nophoto\');this.parentNode.remove()"></div>' +
              '<div><h2>' + esc(S.name) + '</h2><p class="roles">' + esc(S.roles) + '</p>' +
-             A.bio.map(function (t) { return '<p>' + t + '</p>'; }).join('') + '</div></div>' + secs +
-             '<a class="cvlink lr-link" href="' + esc(S.media.cv) + '" target="_blank" rel="noopener">View Full CV ↗</a>' + '</div>';
+             A.bio.map(function (t) { return '<p>' + t + '</p>'; }).join('') + '</div></div>' +
+             '<div class="sec"><h3>Artist Statement</h3>' + S.statement + '</div>' +
+             '<div class="sec cvs"><h3>CV</h3>' +
+             '<a class="cvlink lr-link" href="' + esc(S.media.cv) + '" target="_blank" rel="noopener">Artist CV ↗</a>' +
+             '<a class="cvlink lr-link" href="' + esc(S.media.cvAcademic) + '" target="_blank" rel="noopener">Academic CV ↗</a>' +
+             '</div></div>';
     } },
     'contact': { title: 'Contact', html: function () {
       var C = S.contact;
