@@ -257,3 +257,6 @@ section#controller{left:50%;top:50%;transform:translate(-50%,-50%);z-index:12;fl
 .work p.mine{margin:2px 0 14px;font-size:12.5px;line-height:1.6}
 .work figure.vfig{margin:0 0 18px}.work figure.vfig .vid{margin-bottom:6px}
 .aboutpage .cvs .cvlink{margin:4px 22px 0 0}
+/* big screens: scale the windows up so they keep the same share of the screen */
+@media (min-width:1700px){#panel{zoom:1.25;max-height:calc(86vh / 1.25)}}
+@media (min-width:2200px){#panel{zoom:1.5;max-height:calc(86vh / 1.5)}}
