@@ -46,6 +46,8 @@ window.SITE = {
     ['Genre Classifier', 'Machine Learning Study', '2025', 'Researcher · Developer']
   ],
 
+  filmFestivals: ['Beijing International Film Festival', 'Shanghai International Film Festival', 'Pingyao International Film Festival', 'FIRST International Film Festival', 'LA Shorts International Film Festival', 'HiShorts! Xiamen Short Film Week', 'Greenpoint Film Festival', 'Toronto International Nollywood Film Festival', 'New York International Film Awards'],
+
   filmSelected: [
     ['Once Upon a Time in Boston', 'Feature Film', '2025–2026', 'Music Director · Composer · Songwriter'],
     ['JU', 'Short Film', '2026', 'Composer'],
@@ -1186,7 +1188,7 @@ window.SITE = {
 
   about: {
     bio: [
-      'Salome Yichi Zhang (b. 2002) is an award-winning Chinese-Canadian creative technologist, researcher, and composer working across sound art, film, and music technology. In New York City, she was invited to present a solo exhibition at Flohaus Gallery, and her multichannel and multimedia works have been shown at THE BLANC and NYU’s Audio Lab. While studying in Boston, her work was presented at Cyber Arts Gallery, Emerson Media Art Studio, and Fenway Art Studio. Zhang began her composition studies at the University of Toronto on a top-level scholarship before transferring to Berklee College of Music as a recipient of its World Tour Scholarship Award, earning a B.M. in Electronic Production and Design and Film Scoring. She composed the original score for the independent feature <i>Once Upon a Time in Boston</i>, scheduled for theatrical release in 2028, and was one of the sound designers on <i>Blue Planet Outside the Window</i>, the first live-action 8K documentary filmed entirely in space. Her music has also been featured on Netflix. In 2025, her string quartet toured Canada with the Gaia Quartet and was presented at the Canadian Music Centre in Toronto.'
+      'Salome Yichi Zhang (b. 2002) is an award-winning Chinese-Canadian creative technologist, researcher, and composer working across sound art, film, and music technology. In New York City, she was invited to present a solo exhibition at Flohaus Gallery, and her multichannel and multimedia works have been shown at THE BLANC and NYU’s Audio Lab. While studying in Boston, her work was presented at Cyber Arts Gallery, Emerson Media Art Studio, and Fenway Art Studio. Zhang began her composition studies at the University of Toronto on a top-level scholarship before transferring to Berklee College of Music as a recipient of its World Tour Scholarship Award, earning a B.M. in Electronic Production and Design and Film Scoring. She composed the original score for the independent feature <i>Once Upon a Time in Boston</i>, scheduled for theatrical release in 2028, and was one of the sound designers on <i>Blue Planet Outside the Window</i>, the first live-action 8K documentary filmed entirely in space. Her music has also been featured on Netflix. Films featuring her music or sound work have been selected by the Beijing International Film Festival, Shanghai International Film Festival, and LA Shorts International Film Festival. In 2025, her string quartet toured Canada with the Gaia Quartet and was presented at the Canadian Music Centre in Toronto.'
     ],
     sections: [
       { title: 'Research', text: [
